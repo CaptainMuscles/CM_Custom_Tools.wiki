@@ -51,7 +51,7 @@ The following example creates a weapon that gets the user more drunk every time 
       </li>
     </tools>
 	<comps>
-      <li Class="CM_Custom_Addons.Comps.CompProperties_IncreaseUserHediffSeverityWhenHurt">
+      <li Class="CM_Custom_Tools.Comps.CompProperties_IncreaseUserHediffSeverityWhenHurt">
         <hediff>AlcoholHigh</hediff>
         <severityToHealthFactor>1.0</severityToHealthFactor>
       </li>
@@ -123,7 +123,7 @@ It works with apparel as well, the next example creates a war mask that gets the
       </factionPrerequisiteTags>
     </recipeMaker>
 	<comps>
-      <li Class="CM_Custom_Addons.Comps.CompProperties_IncreaseUserHediffSeverityWhenHurt">
+      <li Class="CM_Custom_Tools.Comps.CompProperties_IncreaseUserHediffSeverityWhenHurt">
         <hediff>SmokeleafHigh</hediff>
         <severityToHealthFactor>1.0</severityToHealthFactor>
       </li>
