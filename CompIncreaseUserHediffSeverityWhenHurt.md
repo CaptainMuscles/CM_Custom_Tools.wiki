@@ -1,6 +1,6 @@
 This comp will increase the severity of a specified hediff on the wearer/equipper of an item every time they get hurt. If the hediff is not present, it will be added.
 
-`Hediff` is the name of the hediff def to give/alter.
+`hediffDef` is the name of the hediff def to give/alter.
 
 `severityToHealthFactor` is multiplied by the total health lost by the pawn to get the amount to alter the hediff's severity by.
 
@@ -63,7 +63,7 @@ The following example creates a weapon that gets the user more drunk every time 
     </tools>
 	<comps>
       <li Class="CM_Custom_Tools.Comps.CompProperties_IncreaseUserHediffSeverityWhenHurt">
-        <hediff>AlcoholHigh</hediff>
+        <hediffDef>AlcoholHigh</hediffDef>
         <severityToHealthFactor>1.0</severityToHealthFactor>
       </li>
     </comps>
@@ -135,7 +135,7 @@ It works with apparel as well, the next example creates a war mask that gets the
     </recipeMaker>
 	<comps>
       <li Class="CM_Custom_Tools.Comps.CompProperties_IncreaseUserHediffSeverityWhenHurt">
-        <hediff>SmokeleafHigh</hediff>
+        <hediffDef>SmokeleafHigh</hediffDef>
         <severityToHealthFactor>1.0</severityToHealthFactor>
       </li>
     </comps>
