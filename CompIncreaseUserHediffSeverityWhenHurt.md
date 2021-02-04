@@ -1,0 +1,1 @@
+This comp will increase the severity of a specified hediff on the user of an item every time they get hurt.
