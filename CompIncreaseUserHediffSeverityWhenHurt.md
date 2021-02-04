@@ -6,7 +6,7 @@ This comp will increase the severity of a specified hediff on the wearer/equippe
 
 ```xml
 <li Class="CM_Custom_Tools.Comps.CompProperties_IncreaseUserHediffSeverityWhenHurt">
-  <hediff>AlcoholHigh</hediff>
+  <hediffDef>AlcoholHigh</hediffDef>
   <severityToHealthFactor>1.0</severityToHealthFactor>
 </li>
 ```
