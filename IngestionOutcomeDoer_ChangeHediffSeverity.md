@@ -85,15 +85,7 @@ The following example creates a drug that reduces the users alcohol high every t
           <hediffDef>AlcoholHigh</hediffDef>
 		  <divideByBodySize>true</divideByBodySize>
 		  <isScalar>false</isScalar>
-          <severity>-0.10</severity>
-		  
-		  <!--use this to multiply severity instead of adding it-->
-		  <!--<isScalar>true</isScalar>
-		  <severity>0.5</severity>-->
-		  
-		  <!--Add toleranceChemical entry to have the effect lowered by tolerance-->
-		  <!--<toleranceChemical>Smokeleaf</toleranceChemical>-->
-          
+          <severity>-0.10</severity>         
         </li>
       </outcomeDoers>
     </ingestible>
