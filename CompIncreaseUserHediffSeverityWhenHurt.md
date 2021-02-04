@@ -1,6 +1,7 @@
 This comp will increase the severity of a specified hediff on the wearer/equipper of an item every time they get hurt. If the hediff is not present, it will be added.
 
 `Hediff` is the name of the hediff def to give/alter.
+
 `severityToHealthFactor` is multiplied by the total health lost by the pawn to get the amount to alter the hediff's severity by.
 
 ```xml
