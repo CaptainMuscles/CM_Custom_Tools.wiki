@@ -4,6 +4,10 @@ If `pawnKind` is set, then that pawn kind will be used.
 
 If not, a random pawn kind from `pawnKinds` will be used.
 
+`letterLabel` will be used as the title for the alert letter. If not present, the default label for manhunter packs will be used.
+`letterText` will be used as the text for the alert letter. If not present, the default text for manhunter packs will be used.
+(for an example with `letterLabel` and `letterText` see the entry for `IncidentWorker_Expanded_ManhunterPackWithBoss`
+
 The following example creates a manhunter pack incident with either yorkshire terriers, or cats:
 ```xml
   <CM_Custom_Tools.IncidentDefExpanded>
