@@ -1,4 +1,4 @@
-This IncidentWorker will create a manhunter pack with one 'boss' creature of a specified PawnKindDef and a group of other pawns in the same manner as IncidentWorker_Expanded_ManhunterPack.
+This IncidentWorker will create a manhunter pack with one 'boss' creature of a specified PawnKindDef and a group of other pawns in the same manner as IncidentWorker_Expanded_ManhunterPack. The total point value of the attack will stay the same (so there will be a few less 'follower' animals in this incident than you would get in IncidentWorker_Expanded_ManhunterPack).
 
 `pawnKind` determines the type of the boss creature.
 
