@@ -1,4 +1,4 @@
-This comp trigger a `CompExplosive` attached to the parent `Thing`. Behaves the same as vanilla `CompProximityFuse`, except that it is triggered by proximity to a specified `ThingRequestGroup` instead of a `ThingDef`. The Thing must have a `CompExplosive` and a `tickerType` value of `Normal` or `Rare`.
+This comp trigger a `CompExplosive` attached to the parent `Thing`. Behaves the same as vanilla `CompProximityFuse`, except that it is triggered by proximity to a specified `ThingRequestGroup` instead of a `ThingDef`. The parent `Thing` must have a `CompExplosive` and a `tickerType` value of `Normal` or `Rare`.
 
 `group` is the name of the `ThingRequestGroup` that can trigger the explosive.
 
